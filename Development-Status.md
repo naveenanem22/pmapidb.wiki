@@ -20,3 +20,6 @@
 * skill - Completed
 * company - Completed
 * businessunit - In Progress
+* domain -
+* deliveryunit
+* department
