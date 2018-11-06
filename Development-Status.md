@@ -1,22 +1,22 @@
 # List of Tables:
 ## Business tables:
-* candidate
-* candidateeducation
-* candidateemploymenthistory
-* employee
-* employeeaddress
-* employeeeducation
-* employeepassport
-* employeeprevemployment
-* employeeskill
-* employeevisa
-* individualaddress
-* interview
-* jobcandidate
-* jobpost
+* candidate - Completed
+* candidateeducation - Completed
+* candidateemploymenthistory - Completed
+* employee - completed
+* employeeaddress - Completed
+* employeeeducation - Completed
+* employeepassport - Completed
+* employeeprevemployment - Completed
+* employeeskill - Completed
+* employeevisa - Completed
+* individualaddress - Completed
+* interview - Completed
+* jobcandidate - Completed
+* jobpost - Completed
 
 ## Configuration/Lookup tables
-* project
-* skill
-* company
-* businessunit
+* project - Completed
+* skill - Completed
+* company - Completed
+* businessunit - In Progress
