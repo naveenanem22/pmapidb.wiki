@@ -1,11 +1,22 @@
-Following are the list of tables across various categories:
-Business tables:
+# List of Tables:
+## Business tables:
+* candidate
+* candidateeducation
+* candidateemploymenthistory
+* employee
+* employeeaddress
+* employeeeducation
+* employeepassport
+* employeeprevemployment
+* employeeskill
+* employeevisa
+* individualaddress
+* interview
+* jobcandidate
+* jobpost
 
- 
-Lookup or Configuration tables:
-`* project`
-`* businessunit`
-`* deliveryunit`
-`* domain: `
-`* company: This is the list of companies from where the candidates or employees can select their previous employers.`
-`* skill`
+## Configuration/Lookup tables
+* project
+* skill
+* company
+* businessunit
