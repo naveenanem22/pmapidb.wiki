@@ -16,3 +16,5 @@
 1. jobpost
 1. project
 1. skill
+1. task
+1. worksegment
