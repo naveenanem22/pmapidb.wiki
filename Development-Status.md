@@ -24,6 +24,5 @@
 * deliveryunit
 * department
 * task - completed: This is a sub-category of project table
-* worksegment - testing
 * timesheet - testing
 * timesheetapproval - testing
