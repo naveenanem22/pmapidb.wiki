@@ -26,3 +26,7 @@
 * task - completed: This is a sub-category of project table
 * timesheet - testing
 * timesheetapproval - testing
+* customerstatus
+* timesheetstatus
+* customer - completed
+
