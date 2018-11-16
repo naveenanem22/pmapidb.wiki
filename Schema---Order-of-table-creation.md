@@ -14,6 +14,7 @@
 1. interview
 1. jobcandidate
 1. jobpost
+1. customer
 1. project
 1. skill
 1. task
